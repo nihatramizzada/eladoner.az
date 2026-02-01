@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pide Menyu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <header>
+     <div class="logo">
+            <a href="menu.html">
+                <img src="./images/logo.ico" alt="">
+            </a>
+        </div>
+        <div class="xett"></div>
+  </header>
+
+ <div class="kategori">
+  <a href="menu.html" class="menyu-link">Geri Dön</a>
+  <a href="https://www.youtube.com/watch?v=52MdZ80kiQk" target="_blank" class="halal-link">
+    <img src="images/halal.png" alt="Halal Logo" />
+  </a>
+</div>
+
+  <div class="section-title">PİDELƏR</div>
+   <div class="xett"></div>
+
+  <div class="pizza-container">
+
+    <!-- 🔁 10 PİZZA KARTI -->
+    <!-- Sadəcə şəkil, başlıq və qiymətləri dəyişirsən -->
+
+    <div class="pizza-card">
+      <img src="images/pidetoyuqlu.jpg" alt="Pide1">
+      <div class="pizza-title">Pide Toyuqlu</div>
+      <div class="pizza-desc">Toyuq filesi (doğranmış və ya çəkilmiş), soğan, yaşıl bibər, pomidor, sarımsaq, tomat pastası, zeytun yağı, duz, qara istiot, pul bibər, pizza pendiri (istəyə görə), xəmiri üçün: un, su, maya, duz.</div>
+      <select onchange="updatePrice(this)">
+        <option value="5.5">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 5.5</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/pidependirli.jpg" alt="Pide2">
+      <div class="pizza-title">Pide Pendirli</div>
+      <div class="pizza-desc">Ağ pendir (və ya kaşar pendiri), cəfəri (istəyə görə), kərə yağı, xəmiri üçün: un, su, maya, duz.</div>
+      <select onchange="updatePrice(this)">
+        <option value="6">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 6</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/pideqiymeli.jpg" alt="Pide3">
+      <div class="pizza-title">Pide Qiyməli</div>
+      <div class="pizza-desc">Dana əti (çəkilmiş), soğan, pomidor, yaşıl bibər, sarımsaq, cəfəri, tomat pastası, duz, qara istiot, pul bibər, zeytun yağı, xəmiri üçün: un, su, maya, duz.</div>
+      <select onchange="updatePrice(this)">
+        <option value="6.5">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 6.5</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/pidesucuqlu.jpg" alt="Pide4">
+      <div class="pizza-title">Pide Sucuqlu</div>
+      <div class="pizza-desc">Sucuq (dilimlənmiş), kaşar pendiri, kərə yağı (və ya zeytun yağı), istəyə görə yumurta, xəmiri üçün: un, su, maya, duz.</div>
+      <select onchange="updatePrice(this)">
+        <option value="6.5">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 6.5</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/pideqarisiq.jpg" alt="Pide5">
+      <div class="pizza-title">Pide Qarışıq</div>
+      <div class="pizza-desc">Çəkilmiş dana əti, sucuq (dilimlənmiş), kaşar pendiri, ağ pendir, pomidor, yaşıl bibər, soğan, kərə yağı, duz, qara istiot, pul bibər, xəmiri üçün: un, su, maya, duz.</div>
+      <select onchange="updatePrice(this)">
+        <option value="7">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 7</div>
+    </div>
+
+
+  <script src="script.js"></script>
+
+  <footer>
+        <div class="insta">
+            <a class="instagram" href="https://www.instagram.com/eladoner.az?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="whatsapp" href="https://wa.me/994556473888" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            <a class="telefon" href="tel:+994104229888">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="elaqe">
+            <a class="telefon" href="tel:+994773489888">Əlaqə : 077 348 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994104229888">010 422 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994556473888">055 647 38 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="unvan">
+            <p>Ünvan: Bakı şəh. Məzahir Rüstəmov 4/6 25 saylı orta məktəblə üzbəüz 7 saylı poliklinikanın yaxınlığında</p>
+            <span class="konum">
+                <a href="https://www.google.com/maps?q=40.3923454284668,49.9617919921875" target="_blank">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                </a>                
+            </span>
+        </div>
+    </footer>
+</body>
+</html>

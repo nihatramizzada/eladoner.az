@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lahmacun Menyu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <header>
+     <div class="logo">
+            <a href="menu.html">
+                <img src="./images/logo.ico" alt="">
+            </a>
+        </div>
+        <div class="xett"></div>
+  </header>
+
+ <div class="kategori">
+  <a href="menu.html" class="menyu-link">Geri Dön</a>
+  <a href="https://www.youtube.com/watch?v=52MdZ80kiQk" target="_blank" class="halal-link">
+    <img src="images/halal.png" alt="Halal Logo" />
+  </a>
+</div>
+
+  <div class="section-title">LAHMACUNLAR</div>
+   <div class="xett"></div>
+
+  <div class="pizza-container">
+
+    <!-- 🔁 10 PİZZA KARTI -->
+    <!-- Sadəcə şəkil, başlıq və qiymətləri dəyişirsən -->
+
+    <div class="pizza-card">
+      <img src="images/lahmacunsade.jpg" alt="Lahmacun1">
+      <div class="pizza-title">Lahmacun Sadə</div>
+      <div class="pizza-desc">Dana əti (çəkilmiş), soğan, pomidor, yaşıl bibər, sarımsaq, cəfəri, tomat pastası, duz, qara istiot, qırmızı pul bibər.</div>
+      <select onchange="updatePrice(this)">
+        <option value="2.8">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 2.8</div>
+    </div>
+
+     <div class="pizza-card">
+      <img src="images/lahmacunacili.jpg" alt="Lahmacun2">
+      <div class="pizza-title">Lahmacun Acılı</div>
+      <div class="pizza-desc">Dana əti (çəkilmiş), soğan, pomidor, yaşıl bibər, sarımsaq, cəfəri, tomat pastası, acı bibər pastası, qırmızı pul bibər, qara istiot, duz.</div>
+      <select onchange="updatePrice(this)">
+        <option value="3">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 3</div>
+    </div>
+
+     <div class="pizza-card">
+      <img src="images/lahmacunpendirli.jpg" alt="Lahmacun3">
+      <div class="pizza-title">Lahmacun Pendirli</div>
+      <div class="pizza-desc">Dana əti (çəkilmiş), soğan, pomidor, yaşıl bibər, sarımsaq, cəfəri, tomat pastası, duz, qara istiot, pul bibər, rəndələnmiş ağ pendir (və ya kaşar pendiri).</div>
+      <select onchange="updatePrice(this)">
+        <option value="3.2">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 3.2</div>
+    </div>
+
+     <div class="pizza-card">
+      <img src="images/lahmacunqozlu.jpg" alt="Lahmacun4">
+      <div class="pizza-title">Lahmacun Qozlu</div>
+      <div class="pizza-desc">Dana əti (çəkilmiş), soğan, pomidor, yaşıl bibər, sarımsaq, cəfəri, tomat pastası, qoz ləpəsi (xırdalanmış), duz, qara istiot, pul bibər.</div>
+      <select onchange="updatePrice(this)">
+        <option value="3.4">1 Ədəd</option>
+      </select>
+      <div class="price">₼ 3.4</div>
+    </div>
+
+
+  <script src="script.js"></script>
+
+  <footer>
+        <div class="insta">
+            <a class="instagram" href="https://www.instagram.com/eladoner.az?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="whatsapp" href="https://wa.me/994556473888" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            <a class="telefon" href="tel:+994104229888">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="elaqe">
+            <a class="telefon" href="tel:+994773489888">Əlaqə : 077 348 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994104229888">010 422 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994556473888">055 647 38 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="unvan">
+            <p>Ünvan: Bakı şəh. Məzahir Rüstəmov 4/6 25 saylı orta məktəblə üzbəüz 7 saylı poliklinikanın yaxınlığında</p>
+            <span class="konum">
+                <a href="https://www.google.com/maps?q=40.3923454284668,49.9617919921875" target="_blank">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                </a>                
+            </span>
+        </div>
+    </footer>
+</body>
+</html>

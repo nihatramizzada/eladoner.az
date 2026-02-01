@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Menyu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <header>
+     <div class="logo">
+            <a href="menu.html">
+                <img src="./images/logo.ico" alt="">
+            </a>
+        </div>
+        <div class="xett"></div>
+  </header>
+
+ <div class="kategori">
+  <a href="menu.html" class="menyu-link">Geri Dön</a>
+  <a href="https://www.youtube.com/watch?v=52MdZ80kiQk" target="_blank" class="halal-link">
+    <img src="images/halal.png" alt="Halal Logo" />
+  </a>
+</div>
+
+  <div class="section-title">PİZZALAR</div>
+   <div class="xett"></div>
+
+  <div class="pizza-container">
+
+    <!-- 🔁 10 PİZZA KARTI -->
+    <!-- Sadəcə şəkil, başlıq və qiymətləri dəyişirsən -->
+
+    <div class="pizza-card">
+      <img src="images/margarita.jpg" alt="Pizza 1">
+      <div class="pizza-title">Pizza Marqarita</div>
+      <div class="pizza-desc">Pizza sousu, pomidor, mozorella pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="7">20 sm</option>
+        <option value="9">25 sm</option>
+        <option value="11">30 sm</option>
+      </select>
+      <div class="price">₼ 7</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/pepperoni.jpg" alt="Pizza 2">
+      <div class="pizza-title">Pizza Pepperoni</div>
+      <div class="pizza-desc">Pizza sousu, pepperoni kolbasa, mozorella pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="8">20 sm</option>
+        <option value="11">25 sm</option>
+        <option value="14">30 sm</option>
+      </select>
+      <div class="price">₼ 8</div>
+    </div>
+
+    <!-- 8 kart da eyni şəkildə, sadəcə value və text dəyiş 💡 -->
+    <!-- Sənlik yer burdadı! 😎 -->
+       <div class="pizza-card">
+      <img src="images/4pendir.jpg" alt="Pizza 3">
+      <div class="pizza-title">Pizza 4 Pendir</div>
+      <div class="pizza-desc">Pizza sousu, mozorella, Feta, Parmezan, Cheddar pendirləri</div>
+      <select onchange="updatePrice(this)">
+        <option value="9">20 sm</option>
+        <option value="12">25 sm</option>
+        <option value="15">30 sm</option>
+      </select>
+      <div class="price">₼ 9</div>
+
+  </div>
+
+  <div class="pizza-card">
+      <img src="images/bbqpizza.jpg" alt="Pizza 4">
+      <div class="pizza-title">Pizza BBQ Toyuq</div>
+      <div class="pizza-desc">Pizza sousu, Qril Toyuğu,
+Göbələk, Mozorella pendiri, Barbekyu sousu</div>
+      <select onchange="updatePrice(this)">
+        <option value="10">20 sm</option>
+        <option value="12">25 sm</option>
+        <option value="14">30 sm</option>
+      </select>
+      <div class="price">₼ 14</div>
+
+  </div>
+
+   <div class="pizza-card">
+      <img src="images/vegeterian.jpg" alt="Pizza 5">
+      <div class="pizza-title">Pizza Vegeterian</div>
+      <div class="pizza-desc">Pizza sousu, Pomidor, Göbələk, Yaşıl bibər, Qara zeytun, Mozorella pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="7">20 sm</option>
+        <option value="9">25 sm</option>
+        <option value="11">30 sm</option>
+      </select>
+      <div class="price">₼ 7</div>
+
+  </div>
+
+   <div class="pizza-card">
+      <img src="images/pizzapolo.jpg" alt="Pizza 6">
+      <div class="pizza-title">Pizza Polo Funghi</div>
+      <div class="pizza-desc">Pizza sousu, Qril Toyuğu, Közlənmiş Bibər, Pomidor, Mozorella pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="8">20 sm</option>
+        <option value="10">25 sm</option>
+        <option value="12">30 sm</option>
+      </select>
+      <div class="price">₼ 8</div>
+
+  </div>
+
+      <div class="pizza-card">
+      <img src="images/meksikano.jpg" alt="Pizza 7">
+      <div class="pizza-title">Pizza Meksikano</div>
+      <div class="pizza-desc">Pizza sousu, Qril Toyuğu, Pomidor, Göbələk , Yaşıl Bibər, Halapeno bibəri, Mozorella Pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="9">20 sm</option>
+        <option value="11">25 sm</option>
+        <option value="13">30 sm</option>
+      </select>
+      <div class="price">₼ 9</div>
+    </div>
+
+        <div class="pizza-card">
+      <img src="images/italyano.jpg" alt="Pizza 8">
+      <div class="pizza-title">Pizza Italyano</div>
+      <div class="pizza-desc">Pizza sousu, Pepperoni, İtalyan Sosisi, Göbələk, Qara Zeytun, Oreqano, Mozorella pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="10">20 sm</option>
+        <option value="12">25 sm</option>
+        <option value="14">30 sm</option>
+      </select>
+      <div class="price">₼ 10</div>
+    </div>
+
+        <div class="pizza-card">
+      <img src="images/elamix.jpg" alt="Pizza 9">
+      <div class="pizza-title">Pizza Əla Mix</div>
+      <div class="pizza-desc">BBQ toyuq, Mexicano, Marqarita və Pepperoni pizzalar 4 in 1</div>
+      <select onchange="updatePrice(this)">
+        <option value="15">30 sm</option>
+        
+      </select>
+      <div class="price">₼ 15</div>
+    </div>
+
+      <div class="pizza-card">
+      <img src="images/amerikana.jpg" alt="Pizza 10">
+      <div class="pizza-title">Pizza Amerikana</div>
+      <div class="pizza-desc">Barbekyu sousu, Qril Toyuğu, Salyami kolbasa, Göbələk , Kartof Fri</div>
+      <select onchange="updatePrice(this)">
+        <option value="10">20 sm</option>
+        <option value="12">25 sm</option>
+        <option value="14">30 sm</option>
+      </select>
+      <div class="price">₼ 10</div>
+    </div>
+
+      <div class="pizza-card">
+      <img src="images/sampion.jpg" alt="Pizza 11">
+      <div class="pizza-title">Pizza Şampion</div>
+      <div class="pizza-desc">Pizza sousu, Şampion Göbələk, Mozorella Pendiri</div>
+      <select onchange="updatePrice(this)">
+        <option value="8">20 sm</option>
+        <option value="10">25 sm</option>
+        <option value="12">30 sm</option>
+      </select>
+      <div class="price">₼ 8</div>
+    </div>
+
+  <script src="script.js"></script>
+
+  <footer>
+        <div class="insta">
+            <a class="instagram" href="https://www.instagram.com/eladoner.az?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="whatsapp" href="https://wa.me/994556473888" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            <a class="telefon" href="tel:+994104229888">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="elaqe">
+            <a class="telefon" href="tel:+994773489888">Əlaqə : 077 348 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994104229888">010 422 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994556473888">055 647 38 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="unvan">
+            <p>Ünvan: Bakı şəh. Məzahir Rüstəmov 4/6 25 saylı orta məktəblə üzbəüz 7 saylı poliklinikanın yaxınlığında</p>
+            <span class="konum">
+                <a href="https://www.google.com/maps?q=40.3923454284668,49.9617919921875" target="_blank">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                </a>                
+            </span>
+        </div>
+    </footer>
+</body>
+</html>

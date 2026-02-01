@@ -1,0 +1,199 @@
+body{
+    background-color: rgb(5, 4, 4);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo{
+    width: 95px;
+    margin: 0 auto;
+}
+
+.logo img{
+    margin-top: 10px;
+    width: 95px;
+}
+
+.xett {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.1));
+}
+
+main{
+    max-width: 560px;
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 24px 16px 24px 16px;
+}
+
+.menyu{
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+    min-height: 34vh;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.kategori{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.kategori img{
+    width: 50px;
+    height: 50px;
+}
+
+.kategori li{
+    display: list-item;
+    transition: .3s;
+    width: 100px;
+    font-size: 18px !important;
+    text-align: center;
+    border-radius: 32px;
+    font-weight: 400 !important;
+    border: 3px solid #c95d35;
+    background: #c95d35;
+    list-style-type: none
+}
+
+.kategori ul{
+    padding: 0;
+}
+
+.kategori ul li:hover{
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    transition: background-color 0.4s ease, color 0.4s ease;
+    color: white;
+    border-color: white;
+    background: #973512;
+}
+
+.kategori a{
+    background-color: transparent;
+    color: inherit;
+    text-decoration: inherit;
+}
+
+.mehsul{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+    margin: 0 20px 0 0 ;
+}
+
+.qiymet{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+}
+
+footer{
+    max-width: 560px;
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 24px 16px 24px 16px;
+    color: white;
+}
+
+.insta{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.insta a{
+    color: #fff;
+    background: #312f2f;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    display: block;
+    text-align: center;
+    border-radius: 30px;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.insta .instagram:hover{
+    background: #8a13b9;
+    color: rgb(0, 0, 0);
+}
+
+.insta .whatsapp:hover{
+    background: #13b913;
+    color: rgb(0, 0, 0);
+}
+
+.insta .telefon:hover{
+    background: #218cca;
+    color: rgb(0, 0, 0);
+}
+
+.elaqe{
+    display: flex;
+    flex-direction: column;
+    padding-right: 12px;
+    overflow-x: hidden;
+    font-size: 16px;
+    text-align: end;
+}
+
+.elaqe a{
+    text-decoration: none;
+    color: white;
+    margin: 5px !important;
+}
+
+.unvan{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+    margin-top: 2rem;
+}
+
+.unvan a{
+    color: #fff;
+    background: #312f2f;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    display: block;
+    text-align: center;
+    border-radius: 30px;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.unvan a:hover{
+    background-color:rgba(33, 75, 190, 0.726);
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+}

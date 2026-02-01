@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dönər Menyu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <header>
+     <div class="logo">
+            <a href="menu.html">
+                <img src="./images/logo.ico" alt="">
+            </a>
+        </div>
+        <div class="xett"></div>
+  </header>
+
+ <div class="kategori">
+  <a href="menu.html" class="menyu-link">Geri Dön</a>
+  <a href="https://www.youtube.com/watch?v=52MdZ80kiQk" target="_blank" class="halal-link">
+    <img src="images/halal.png" alt="Halal Logo" />
+  </a>
+</div>
+
+  <div class="section-title">DÖNƏRLƏR</div>
+   <div class="xett"></div>
+
+  <div class="pizza-container">
+
+    <!-- 🔁 10 PİZZA KARTI -->
+    <!-- Sadəcə şəkil, başlıq və qiymətləri dəyişirsən -->
+
+    <div class="pizza-card">
+      <img src="images/donercorekde.jpg" alt="Dönər1">
+      <div class="pizza-title">Toyuq Dönər Çörəkdə</div>
+      <div class="pizza-desc">Çörək, toyuq əti, ranç sous, burger sous, pomidor, xiyar, qırmızı soğan, turşu xiyar, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="2">50 qram</option>
+        <option value="2.5">70 qram</option>
+        <option value="3">100 qram</option>
+      </select>
+      <div class="price">₼ 2</div>
+    </div>
+
+     <div class="pizza-card">
+      <img src="images/donerlavasda.jpg" alt="Dönər2">
+      <div class="pizza-title">Toyuq Dönər Lavaşda</div>
+      <div class="pizza-desc">Lavaş, toyuq əti, ranç sous, burger sous, pomidor, xiyar, qırmızı soğan, turşu xiyar, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="2.5">50 qram</option>
+        <option value="3">70 qram</option>
+        <option value="3.5">100 qram</option>
+      </select>
+      <div class="price">₼ 2.5</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/basdirma.jpg" alt="Dönər3">
+      <div class="pizza-title">Basdırma Çörəkdə</div>
+      <div class="pizza-desc">Çörək, basdırma toyuq əti, ranç sous, burger sous, pomidor, xiyar, qırmızı soğan, turşu xiyar, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="2.5">50 qram</option>
+        <option value="3">70 qram</option>
+        <option value="3.5">100 qram</option>
+      </select>
+      <div class="price">₼ 2.5</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/saurmacorekde.jpg" alt="Dönər4">
+      <div class="pizza-title">Şaurma Çörəkdə</div>
+      <div class="pizza-desc">Çörək, toyuq əti, şaurma sousu, turşu xiyar</div>
+      <select onchange="updatePrice(this)">
+        <option value="3">50 qram</option>
+        <option value="3.5">70 qram</option>
+        <option value="4">100 qram</option>
+      </select>
+      <div class="price">₼ 3</div>
+    </div>
+
+
+    <div class="pizza-card">
+      <img src="images/saurmalavasda.jpg" alt="Dönər5">
+      <div class="pizza-title">Şaurma Lavaşda</div>
+      <div class="pizza-desc">Lavaş, toyuq əti, şaurma sousu, turşu xiyar</div>
+      <select onchange="updatePrice(this)">
+        <option value="3.5">50 qram</option>
+        <option value="4">70 qram</option>
+        <option value="4.5">100 qram</option>
+      </select>
+      <div class="price">₼ 3.5</div>
+    </div>
+
+
+    <div class="pizza-card">
+      <img src="images/limuzincorekde.jpg" alt="Dönər6">
+      <div class="pizza-title">Limuzin Çörəkdə</div>
+      <div class="pizza-desc">Limuzin çörəyi ,toyuq əti, ranç sous, burger sous, pomidor, xiyar, qırmızı soğan, turşu xiyar, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="4">150 qram</option>
+      </select>
+      <div class="price">₼ 4</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/limuzinlavasda.jpg" alt="Dönər6">
+      <div class="pizza-title">Limuzin Lavaşda</div>
+      <div class="pizza-desc">Lavaş ,toyuq əti, ranç sous, burger sous, pomidor, xiyar, qırmızı soğan, turşu xiyar, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="4.5">150 qram</option>
+      </select>
+      <div class="price">₼ 4.5</div>
+    </div>
+
+     <div class="pizza-card">
+      <img src="images/porsiyon.jpg" alt="Dönər7">
+      <div class="pizza-title">Porsiyon Dönər</div>
+      <div class="pizza-desc">Toyuq əti, pomidor,xiyar, qırmızı soğan , turşu xiyar, ranç sous, burger sous, kartof fri</div>
+      <select onchange="updatePrice(this)">
+        <option value="4">100 qram</option>
+        <option value="5">150 qram</option>
+        <option value="6">200 qram</option>
+      </select>
+      <div class="price">₼ 4</div>
+    </div>
+
+      <div class="pizza-card">
+      <img src="images/eladonercorekde.jpg" alt="Dönər8">
+      <div class="pizza-title">Əla Dönər Çörəkdə</div>
+      <div class="pizza-desc">Çörək, toyuq əti, pomidor, xiyar, qırmızı soğan, turşu xiyar, ranç sous, burger sous, pendirli sous, sumax, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="4">100 qram</option>
+      </select>
+      <div class="price">₼ 4</div>
+    </div>
+
+     <div class="pizza-card">
+      <img src="images/eladonerlavasda.jpg" alt="Dönər9">
+      <div class="pizza-title">Əla Dönər Lavaşda</div>
+      <div class="pizza-desc">Lavaş, toyuq əti, pomidor, xiyar, qırmızı soğan, turşu xiyar, ranç sous, burger sous, pendirli sous, sumax, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="4.5">100 qram</option>
+      </select>
+      <div class="price">₼ 4.5</div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="images/hotdog.jpg" alt="Dönər10">
+      <div class="pizza-title">Hotdog</div>
+      <div class="pizza-desc">Çörək, toyuq sosis, ranç sous, burger sous, pomidor, xiyar, qırmızı soğan, turşu xiyar, isgəndər sous</div>
+      <select onchange="updatePrice(this)">
+        <option value="1.5">1 sosisli</option>
+        <option value="2">2 sosisli</option>
+      </select>
+      <div class="price">₼ 1.5</div>
+    </div>
+
+
+
+  <script src="script.js"></script>
+
+  <footer>
+        <div class="insta">
+            <a class="instagram" href="https://www.instagram.com/eladoner.az?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="whatsapp" href="https://wa.me/994556473888" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            <a class="telefon" href="tel:+994104229888">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="elaqe">
+            <a class="telefon" href="tel:+994773489888">Əlaqə : 077 348 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994104229888">010 422 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994556473888">055 647 38 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="unvan">
+            <p>Ünvan: Bakı şəh. Məzahir Rüstəmov 4/6 25 saylı orta məktəblə üzbəüz 7 saylı poliklinikanın yaxınlığında</p>
+            <span class="konum">
+                <a href="https://www.google.com/maps?q=40.3923454284668,49.9617919921875" target="_blank">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                </a>                
+            </span>
+        </div>
+    </footer>
+</body>
+</html>

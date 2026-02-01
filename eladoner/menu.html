@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Əla Dönər</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="icon" type="image/ico" href="./images/logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        /* Qar animasiyası üçün CSS */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            user-select: none;
+            pointer-events: none;
+            z-index: 9999;
+            animation-name: fall;
+            animation-timing-function: linear;
+            animation-iteration-count: 1;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+        /* Yolka */
+        .fixed-tree {
+            position: fixed;
+            right: 20px;
+            bottom: 30px;
+            z-index: 9997;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .fixed-tree img {
+            width: 130px;
+            height: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .fixed-tree:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="menu.html">
+                <img src="./images/logo.ico" alt="">
+            </a>
+        </div>
+        <div class="xett"></div>
+    </header>
+    <main>
+        <div class="kategori">
+            <ul>
+                <a href="">
+                    <li>Menyu</li>
+                </a>
+            </ul>
+            <a href="https://www.youtube.com/watch?v=52MdZ80kiQk" target="_blank">
+                <img src="images/halal.png">
+            </a>
+        </div>
+        <div class="xett"></div>
+        <div class="menyu">
+            <a href="kombo.html">
+                <div class="menyu1">
+                    <div class="menyu11">KOMBO</div>
+                </div>
+            </a>
+            <a href="doner.html">
+                <div class="menyu2">
+                    <div class="menyu22">DÖNƏR</div>
+                </div>
+            </a>
+            <a href="pizza.html">
+                <div class="menyu3">
+                    <div class="menyu33">PİZZA</div>
+                </div>
+            </a>
+            <a href="lahmacun.html">
+                <div class="menyu4">
+                    <div class="menyu44">LAHMACUN</div>
+                </div>
+            </a>
+            <a href="pide.html">
+                <div class="menyu5">
+                    <div class="menyu55">PİDE</div>
+                </div>
+            </a>
+            <a href="elaveler.html">
+                <div class="menyu6">
+                    <div class="menyu66">ƏLAVƏ</div>
+                </div>
+            </a>
+            <a href="sorba.html">
+                <div class="menyu7">
+                    <div class="menyu77">ŞORBA</div>
+                </div>
+            </a>
+            <a href="ickiler.html">
+                <div class="menyu8">
+                    <div class="menyu88">İÇKİ</div>
+                </div>
+            </a>
+        </div>
+    </main>
+    <div class="xett"></div>
+    <footer>
+        <div class="insta">
+            <a class="instagram" href="https://www.instagram.com/eladoner.az" target="_blank">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="whatsapp" href="https://wa.me/994556473888" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994104229888">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="elaqe">
+            <a class="telefon" href="tel:+994773489888">Əlaqə : 077 348 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994104229888">010 422 98 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+            <a class="telefon" href="tel:+994556473888">055 647 38 88&nbsp;
+                <i class="fa fa-phone" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="unvan">
+            <p>Ünvan: Bakı şəh. Məzahir Rüstəmov 4/6</p>
+            <span class="konum">
+                <a href="https://www.google.com/maps?q=40.3923454284668,49.9617919921875" target="_blank">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                </a>                
+            </span>
+        </div>
+    </footer> 
+    
+</body>
+</html>
